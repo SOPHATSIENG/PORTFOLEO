@@ -1,5 +1,5 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap");
 
 * {
   margin: 0;
@@ -12,7 +12,11 @@ html {
 }
 
 body {
-  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family:
+    "Inter",
+    -apple-system,
+    BlinkMacSystemFont,
+    sans-serif;
 
   background: #0a0a0f;
   color: #f0f0f5;
@@ -27,9 +31,21 @@ body {
   pointer-events: none;
   overflow: hidden;
   background:
-    radial-gradient(circle at 18% 22%, rgba(255, 119, 61, 0.22), transparent 44%),
-    radial-gradient(circle at 82% 14%, rgba(0, 196, 255, 0.16), transparent 42%),
-    radial-gradient(circle at 52% 84%, rgba(107, 87, 255, 0.1), transparent 46%),
+    radial-gradient(
+      circle at 18% 22%,
+      rgba(255, 119, 61, 0.22),
+      transparent 44%
+    ),
+    radial-gradient(
+      circle at 82% 14%,
+      rgba(0, 196, 255, 0.16),
+      transparent 42%
+    ),
+    radial-gradient(
+      circle at 52% 84%,
+      rgba(107, 87, 255, 0.1),
+      transparent 46%
+    ),
     linear-gradient(180deg, #080a12 0%, #090b14 45%, #070911 100%);
 }
 
@@ -55,7 +71,12 @@ body {
   height: 420px;
   left: -120px;
   top: -80px;
-  background: radial-gradient(circle, rgba(255, 125, 71, 0.34), rgba(255, 125, 71, 0.05) 60%, transparent 70%);
+  background: radial-gradient(
+    circle,
+    rgba(255, 125, 71, 0.34),
+    rgba(255, 125, 71, 0.05) 60%,
+    transparent 70%
+  );
 }
 
 .orb-b {
@@ -63,7 +84,12 @@ body {
   height: 460px;
   right: -150px;
   top: 24%;
-  background: radial-gradient(circle, rgba(0, 208, 255, 0.3), rgba(0, 208, 255, 0.06) 62%, transparent 72%);
+  background: radial-gradient(
+    circle,
+    rgba(0, 208, 255, 0.3),
+    rgba(0, 208, 255, 0.06) 62%,
+    transparent 72%
+  );
 }
 
 .orb-c {
@@ -71,7 +97,12 @@ body {
   height: 380px;
   left: 36%;
   bottom: -160px;
-  background: radial-gradient(circle, rgba(120, 99, 255, 0.2), rgba(120, 99, 255, 0.04) 64%, transparent 76%);
+  background: radial-gradient(
+    circle,
+    rgba(120, 99, 255, 0.2),
+    rgba(120, 99, 255, 0.04) 64%,
+    transparent 76%
+  );
 }
 
 .dynamic-beam {
@@ -80,7 +111,12 @@ body {
   height: 210px;
   left: 15%;
   top: 8%;
-  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.05), transparent);
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.05),
+    transparent
+  );
   filter: blur(16px);
   transform-origin: center;
 }
@@ -91,7 +127,12 @@ body {
   left: 8%;
   width: 80vw;
   height: 180px;
-  background: linear-gradient(90deg, transparent, rgba(0, 195, 255, 0.05), transparent);
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(0, 195, 255, 0.05),
+    transparent
+  );
 }
 
 @keyframes driftGrid {
@@ -134,8 +175,13 @@ body {
   }
 }
 
-h1, h2, h3, h4, h5, h6 {
-  font-family: 'Inter', sans-serif;
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Inter", sans-serif;
   font-weight: 700;
   letter-spacing: -0.02em;
 }
@@ -192,7 +238,7 @@ button {
 }
 
 .timeline::before {
-  content: '';
+  content: "";
   position: absolute;
   left: 50%;
   transform: translateX(-50%);
@@ -220,7 +266,7 @@ button {
 }
 
 .timeline-item::before {
-  content: '';
+  content: "";
   position: absolute;
   top: 20px;
   width: 20px;
@@ -244,8 +290,10 @@ button {
   border-radius: 16px;
   backdrop-filter: blur(10px);
   border: 1px solid rgba(255, 107, 53, 0.1);
-  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
 }
 
 .timeline-item:hover .timeline-content {
@@ -272,8 +320,12 @@ button {
 
 /* Testimonials */
 .testimonial {
-  background: linear-gradient(135deg, rgba(255,107,53,0.1), rgba(0,217,255,0.1));
-  border: 1px solid rgba(255,107,53,0.2);
+  background: linear-gradient(
+    135deg,
+    rgba(255, 107, 53, 0.1),
+    rgba(0, 217, 255, 0.1)
+  );
+  border: 1px solid rgba(255, 107, 53, 0.2);
 }
 
 .carousel {
@@ -286,6 +338,95 @@ button {
 .carousel-item {
   flex: 0 0 100%;
   scroll-snap-align: start;
+}
+
+/* Project Filter Buttons */
+.filter-btn {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: #8a8a9a;
+  padding: 0.6rem 1.4rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  letter-spacing: 0.02em;
+}
+
+.filter-btn:hover {
+  border-color: #ff6b35;
+  color: #f0f0f5;
+}
+
+.filter-btn.active {
+  background: linear-gradient(135deg, #ff6b35, #00d9ff);
+  border-color: transparent;
+  color: #041016;
+}
+
+/* Skill Progress Bar */
+.skill-bar-track {
+  width: 100%;
+  height: 6px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 999px;
+  overflow: hidden;
+  margin-top: 0.5rem;
+}
+
+.skill-bar-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #ff6b35, #00d9ff);
+}
+
+/* Animated section entrance */
+.section-entrance {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.section-entrance.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Contact form focus styles */
+.contact-input:focus,
+.contact-textarea:focus {
+  outline: none;
+  border-color: #ff6b35 !important;
+  box-shadow: 0 0 0 3px rgba(255, 107, 53, 0.15) !important;
+}
+
+/* Skeleton shimmer for loading states - subtle */
+@keyframes shimmer {
+  0% { background-position: -200px 0; }
+  100% { background-position: calc(200px + 100%) 0; }
+}
+
+/* Image lazy-load fade */
+.project-card img,
+.project-card div[style*="background"] {
+  transition: opacity 0.4s ease;
+}
+
+/* Toast notification for contact form */
+.toast-message {
+  position: fixed;
+  top: 2rem;
+  right: 2rem;
+  z-index: 9999;
+  padding: 1rem 1.5rem;
+  border-radius: 12px;
+  background: rgba(10, 10, 15, 0.95);
+  border: 1px solid rgba(0, 217, 255, 0.3);
+  backdrop-filter: blur(12px);
+  color: #f0f0f5;
+  font-weight: 600;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
 }
 
 @media (max-width: 768px) {
