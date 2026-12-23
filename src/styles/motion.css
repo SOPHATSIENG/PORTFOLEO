@@ -1,0 +1,250 @@
+.scene,
+.sky,
+.scene canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.scene {
+  z-index: -2;
+  overflow: hidden;
+}
+.scene canvas {
+  z-index: auto;
+}
+.sky {
+  isolation: isolate;
+}
+h1 span {
+  display: inline-block;
+}
+h1 span + span {
+  margin-left: 0.19em;
+}
+.role .typing {
+  font-weight: inherit;
+  display: inline-block;
+}
+.spark,
+.firefly,
+.meteor {
+  position: absolute;
+  display: block;
+}
+.spark,
+.firefly {
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 0 8px 2px #d8e6ff;
+}
+.firefly {
+  background: #fff6b7;
+  box-shadow: 0 0 9px 2px #ffd788b0;
+}
+.meteor {
+  width: min(16vw, 180px);
+  height: 2px;
+  left: 32%;
+  top: 7%;
+  background: linear-gradient(90deg, #fff, transparent);
+  opacity: 0;
+  rotate: -31deg;
+  filter: drop-shadow(0 0 4px #bddbff);
+}
+.meteor.second {
+  left: 88%;
+  top: 12%;
+  animation-delay: 3.2s;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .spark {
+    animation: twinkle 3.6s ease-in-out infinite;
+  }
+  .firefly {
+    animation: float 8s ease-in-out infinite;
+  }
+  .meteor {
+    animation: shoot 7s ease-in infinite;
+  }
+  .sky {
+    animation: dawn 1.5s ease-out;
+  }
+  nav {
+    animation: drop 0.72s ease-out;
+  }
+  .hero-bottom,
+  .availability {
+    animation: enter 0.55s ease-out backwards;
+  }
+  .hero-bottom {
+    animation-delay: 1.25s;
+  }
+  h1 span {
+    animation: rise 0.95s cubic-bezier(0.18, 0.78, 0.2, 1) backwards;
+  }
+  .typing {
+    position: relative;
+    animation: type 1.6s steps(32) 0.55s backwards;
+  }
+  .typing:after {
+    content: "";
+    position: absolute;
+    top: 15%;
+    bottom: 10%;
+    width: 2px;
+    background: white;
+    opacity: 0;
+    animation: caret 1.6s steps(32) 0.55s;
+  }
+  .hero-copy .btn {
+    animation: enter 0.65s 0.95s backwards;
+  }
+  .hero-copy .btn + .btn {
+    animation-delay: 1.1s;
+  }
+  .scroll svg {
+    animation: bounce 2s infinite;
+  }
+  .availability span {
+    animation: pulse 2s infinite;
+  }
+  .tag,
+  .card {
+    transition:
+      scale 0.4s,
+      translate 0.4s,
+      border-color 0.3s;
+  }
+  @media (hover: hover) {
+    .btn:hover,
+    .round:hover,
+    .tag:hover {
+      transform: translateY(-4px);
+    }
+    .card:hover {
+      translate: 0 -6px;
+    }
+  }
+  @supports (animation-timeline: view()) {
+    .portrait,
+    .timeline,
+    #skills article,
+    #contact form,
+    #about > div {
+      animation: slide linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 45%;
+    }
+    #skills article:nth-child(even) {
+      animation-range: entry 0% entry 62%;
+    }
+  }
+}
+@keyframes slide {
+  from {
+    opacity: 0.12;
+    transform: translateY(46px) scale(0.96);
+  }
+}
+@keyframes twinkle {
+  0%,
+  100% {
+    opacity: 0.08;
+    scale: 0.4;
+  }
+  45% {
+    opacity: 0.95;
+    scale: 1.15;
+  }
+}
+@keyframes float {
+  0%,
+  100% {
+    opacity: 0;
+    transform: translate(-10px, 25px);
+  }
+  32% {
+    opacity: 0.85;
+  }
+  65% {
+    opacity: 0.28;
+    transform: translate(24px, -35px);
+  }
+  100% {
+    transform: translate(-8px, -90px);
+  }
+}
+@keyframes shoot {
+  0% {
+    opacity: 0;
+    transform: translateX(0);
+  }
+  4% {
+    opacity: 1;
+  }
+  17%,
+  100% {
+    opacity: 0;
+    transform: translateX(-45vw);
+  }
+}
+@keyframes drop {
+  from {
+    opacity: 0;
+    translate: 0 -45px;
+  }
+}
+@keyframes dawn {
+  from {
+    opacity: 0.35;
+    scale: 1.12;
+  }
+}
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(45px) rotate(3deg);
+    filter: blur(9px);
+  }
+}
+@keyframes type {
+  from {
+    clip-path: inset(0 100% 0 0);
+  }
+  to {
+    clip-path: inset(0 -3px 0 0);
+  }
+}
+@keyframes caret {
+  from {
+    left: 0;
+    opacity: 1;
+  }
+  to {
+    left: calc(100% - 2px);
+    opacity: 1;
+  }
+}
+@keyframes bounce {
+  50% {
+    translate: 0 6px;
+  }
+}
+@keyframes pulse {
+  60% {
+    box-shadow: 0 0 0 7px #75f3cc00;
+  }
+  0% {
+    box-shadow: 0 0 0 0 #75f3ccaa;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .spark,
+  .firefly {
+    display: none;
+  }
+}

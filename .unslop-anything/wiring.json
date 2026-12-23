@@ -1,0 +1,465 @@
+{
+  "version": 1,
+  "targets": [
+    "src",
+    "index.html"
+  ],
+  "items": [
+    {
+      "kind": "file",
+      "value": "src/App.tsx",
+      "file": "src/App.tsx",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "src/components/DynamicBackground.tsx",
+      "file": "src/components/DynamicBackground.tsx",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "src/components/FloatingSocialBar.tsx",
+      "file": "src/components/FloatingSocialBar.tsx",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "src/components/Footer.tsx",
+      "file": "src/components/Footer.tsx",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "src/components/Navigation.tsx",
+      "file": "src/components/Navigation.tsx",
+      "line": 1
+    },
+    {
+      "kind": "handler",
+      "value": "onPointerMove if",
+      "line": 55,
+      "file": "src/components/Navigation.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onPointerLeave event.currentTarget.style.removeProperty",
+      "line": 61,
+      "file": "src/components/Navigation.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "links",
+      "line": 63,
+      "file": "src/components/Navigation.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/components/PortfolioFolder.tsx",
+      "file": "src/components/PortfolioFolder.tsx",
+      "line": 1
+    },
+    {
+      "kind": "link",
+      "value": "#projects",
+      "line": 19,
+      "file": "src/components/PortfolioFolder.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick onSelect",
+      "line": 20,
+      "file": "src/components/PortfolioFolder.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/components/PortfolioIntro.tsx",
+      "file": "src/components/PortfolioIntro.tsx",
+      "line": 1
+    },
+    {
+      "kind": "id",
+      "value": "portfolio-intro",
+      "line": 27,
+      "file": "src/components/PortfolioIntro.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/components/ProjectBackground.tsx",
+      "file": "src/components/ProjectBackground.tsx",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "src/components/ProjectCard.tsx",
+      "file": "src/components/ProjectCard.tsx",
+      "line": 1
+    },
+    {
+      "kind": "handler",
+      "value": "onClick dialog.current.showModal",
+      "line": 33,
+      "file": "src/components/ProjectCard.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick if",
+      "line": 40,
+      "file": "src/components/ProjectCard.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick dialog.current.close",
+      "line": 49,
+      "file": "src/components/ProjectCard.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "detail-",
+      "line": 46,
+      "file": "src/components/ProjectCard.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/components/ScrollToTop.tsx",
+      "file": "src/components/ScrollToTop.tsx",
+      "line": 1
+    },
+    {
+      "kind": "link",
+      "value": "#hero",
+      "line": 4,
+      "file": "src/components/ScrollToTop.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/components/SectionDivider.tsx",
+      "file": "src/components/SectionDivider.tsx",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "src/data/achievements.ts",
+      "file": "src/data/achievements.ts",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "src/data/education.ts",
+      "file": "src/data/education.ts",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "src/data/photos.ts",
+      "file": "src/data/photos.ts",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "src/data/profile.ts",
+      "file": "src/data/profile.ts",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "src/data/projects.ts",
+      "file": "src/data/projects.ts",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "src/data/skills.ts",
+      "file": "src/data/skills.ts",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "src/data/testimonials.ts",
+      "file": "src/data/testimonials.ts",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "src/index.css",
+      "file": "src/index.css",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "src/main.tsx",
+      "file": "src/main.tsx",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "src/motion/useProjectScroll.ts",
+      "file": "src/motion/useProjectScroll.ts",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "src/motion/variants.ts",
+      "file": "src/motion/variants.ts",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "src/sections/About.tsx",
+      "file": "src/sections/About.tsx",
+      "line": 1
+    },
+    {
+      "kind": "link",
+      "value": "#contact",
+      "line": 28,
+      "file": "src/sections/About.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "about",
+      "line": 7,
+      "file": "src/sections/About.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/sections/Contact.tsx",
+      "file": "src/sections/Contact.tsx",
+      "line": 1
+    },
+    {
+      "kind": "field",
+      "value": "name",
+      "line": 64,
+      "file": "src/sections/Contact.tsx"
+    },
+    {
+      "kind": "field",
+      "value": "email",
+      "line": 68,
+      "file": "src/sections/Contact.tsx"
+    },
+    {
+      "kind": "field",
+      "value": "message",
+      "line": 73,
+      "file": "src/sections/Contact.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onSubmit submit",
+      "line": 58,
+      "file": "src/sections/Contact.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "contact",
+      "line": 31,
+      "file": "src/sections/Contact.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/sections/Education.tsx",
+      "file": "src/sections/Education.tsx",
+      "line": 1
+    },
+    {
+      "kind": "id",
+      "value": "education",
+      "line": 5,
+      "file": "src/sections/Education.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/sections/Hero.tsx",
+      "file": "src/sections/Hero.tsx",
+      "line": 1
+    },
+    {
+      "kind": "link",
+      "value": "#projects",
+      "line": 31,
+      "file": "src/sections/Hero.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "#about",
+      "line": 41,
+      "file": "src/sections/Hero.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "hero",
+      "line": 7,
+      "file": "src/sections/Hero.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/sections/PhotoCollage.tsx",
+      "file": "src/sections/PhotoCollage.tsx",
+      "line": 1
+    },
+    {
+      "kind": "id",
+      "value": "photos",
+      "line": 72,
+      "file": "src/sections/PhotoCollage.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/sections/Projects.tsx",
+      "file": "src/sections/Projects.tsx",
+      "line": 1
+    },
+    {
+      "kind": "handler",
+      "value": "onSelect setActive",
+      "line": 79,
+      "file": "src/sections/Projects.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onKeyDown switchTab",
+      "line": 100,
+      "file": "src/sections/Projects.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick setActive",
+      "line": 110,
+      "file": "src/sections/Projects.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick move",
+      "line": 162,
+      "file": "src/sections/Projects.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "folders",
+      "line": 73,
+      "file": "src/sections/Projects.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "projects",
+      "line": 93,
+      "file": "src/sections/Projects.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "tab-",
+      "line": 105,
+      "file": "src/sections/Projects.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "portfolio-panel",
+      "line": 130,
+      "file": "src/sections/Projects.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/sections/Skills.tsx",
+      "file": "src/sections/Skills.tsx",
+      "line": 1
+    },
+    {
+      "kind": "id",
+      "value": "skills",
+      "line": 5,
+      "file": "src/sections/Skills.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/sections/Testimonials.tsx",
+      "file": "src/sections/Testimonials.tsx",
+      "line": 1
+    },
+    {
+      "kind": "handler",
+      "value": "onMouseEnter setHover",
+      "line": 34,
+      "file": "src/sections/Testimonials.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onMouseLeave setHover",
+      "line": 35,
+      "file": "src/sections/Testimonials.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick setPaused",
+      "line": 61,
+      "file": "src/sections/Testimonials.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick setPaused",
+      "line": 71,
+      "file": "src/sections/Testimonials.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "testimonials",
+      "line": 36,
+      "file": "src/sections/Testimonials.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/styles/folders.css",
+      "file": "src/styles/folders.css",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "src/styles/motion.css",
+      "file": "src/styles/motion.css",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "src/styles/photos.css",
+      "file": "src/styles/photos.css",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "src/styles/portfolio.css",
+      "file": "src/styles/portfolio.css",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "src/styles/theme.css",
+      "file": "src/styles/theme.css",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "index.html",
+      "file": "index.html",
+      "line": 1
+    },
+    {
+      "kind": "link",
+      "value": "/mark.svg",
+      "line": 5,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "https://portfolio-eta-sage-44.vercel.app/",
+      "line": 26,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "root",
+      "line": 31,
+      "file": "index.html"
+    }
+  ]
+}

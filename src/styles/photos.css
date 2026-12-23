@@ -1,0 +1,58 @@
+#photos {
+  height: 220svh;
+  scroll-margin-top: -78px;
+}
+.photo-stage {
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  overflow: clip;
+  display: grid;
+  place-items: center;
+  padding-top: 78px;
+}
+.photo-board {
+  position: relative;
+  width: min(100vw, 205svh);
+  height: min(88svh, 54vw);
+}
+.snapshot {
+  position: absolute;
+  left: var(--x);
+  top: var(--y);
+  width: var(--size);
+  translate: -50% -50%;
+  aspect-ratio: 4/5;
+  overflow: hidden;
+  border-radius: clamp(7px, 0.68vw, 20px);
+  box-shadow:
+    0 8px 24px #07132a26,
+    0 2px 6px #07132a18;
+}
+.snapshot > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+@media (max-aspect-ratio: 1/1) {
+  .photo-board {
+    width: min(100vw, 68svh);
+    height: min(85svh, 158vw);
+  }
+  .snapshot {
+    left: var(--mx);
+    top: var(--my);
+    width: var(--ms);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  #photos {
+    height: auto;
+  }
+  .photo-stage {
+    position: relative;
+    height: auto;
+    padding-block: 5vw;
+  }
+}
+

@@ -1,0 +1,178 @@
+#folders {
+  padding: clamp(135px, 14vw, 185px) 0 90px;
+  overflow-x: clip;
+}
+@keyframes reveal-folder {
+  from {
+    opacity: 0;
+    translate: var(--slide, 0px) 52px;
+    scale: 0.92;
+  }
+  to {
+    opacity: 1;
+    translate: 0 0;
+    scale: 1;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .folder:not(:focus-visible) {
+      animation: reveal-folder linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 85%;
+    }
+    .folder:first-child {
+      --slide: -5vw;
+    }
+    .folder:nth-child(2) {
+      --slide: 5vw;
+    }
+  }
+}
+.folders {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 400px));
+  justify-content: center;
+  column-gap: clamp(36px, 14vw, 200px);
+  row-gap: clamp(105px, 12vw, 150px);
+}
+.folder {
+  display: block;
+  position: relative;
+  isolation: isolate;
+  container-type: inline-size;
+  width: 100%;
+  aspect-ratio: 5/4;
+  perspective: 950px;
+  outline-offset: 10px;
+  border-radius: 7%;
+  color: white;
+}
+.folder:last-child {
+  grid-column: 1/-1;
+  max-width: 400px;
+  width: calc((100% - clamp(36px, 14vw, 200px)) / 2);
+  justify-self: center;
+}
+.folder-back,
+.folder-front {
+  position: absolute;
+  inset: 0;
+  background: url("/folder-back.svg") center/contain no-repeat;
+}
+.folder-front {
+  background-image: url("/folder-front.svg");
+  transform-origin: bottom;
+  transition: transform 0.55s;
+}
+.sheet {
+  position: absolute;
+  left: 10%;
+  width: 80%;
+  height: 46%;
+  border-radius: 4cqw;
+  overflow: hidden;
+  background: #222534;
+  border: 1px solid #ffffff50;
+  box-shadow: 0 3px 10px #0004;
+  transition: transform 0.64s cubic-bezier(0.2, 0.7, 0.18, 1.15);
+}
+.sheet:nth-child(2) {
+  top: 34%;
+  --fan: translate(-15%, -133%) rotate(-6deg);
+}
+.sheet:nth-child(3) {
+  top: 39%;
+  left: 8%;
+  --fan: translate(-2%, -118%) rotate(-2deg);
+}
+.sheet:nth-child(4) {
+  top: 44%;
+  --fan: translate(10%, -103%) rotate(2deg);
+}
+.sheet:nth-child(5) {
+  top: 49%;
+  --fan: translate(14%, -90%) rotate(7deg);
+}
+.sheet img,
+.paper {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+}
+.paper {
+  display: grid;
+  place-items: center;
+  background: linear-gradient(130deg, #f3ead7, #c6d7ef);
+  color: #40375a;
+  outline: 3px double #82704d;
+  outline-offset: -2cqw;
+  font-size: 14cqw;
+}
+.paper svg {
+  color: inherit;
+}
+.folder:nth-child(3) .paper {
+  background: linear-gradient(150deg, #f9ebce, #bf9761);
+}
+.folder-label,
+.more {
+  position: absolute;
+  bottom: 8%;
+  text-shadow: 0 1px 4px #0009;
+}
+.folder-label {
+  left: 8%;
+  text-align: left;
+  font-size: 4.6cqw;
+  font-weight: 800;
+}
+.folder-label strong {
+  display: block;
+  font-size: 10cqw;
+  color: white;
+  line-height: 1.05;
+}
+.more {
+  right: 6%;
+  width: 18%;
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  border-radius: 32%;
+  background: linear-gradient(#323238, #19191e);
+  border: 1px solid #ffffff26;
+  box-shadow:
+    0 5px 12px #0006,
+    inset 0 1px #ffffff40;
+  font-size: 9cqw;
+}
+.more svg {
+  color: white;
+}
+.folder:focus-visible .sheet {
+  transform: var(--fan);
+}
+.folder:focus-visible .folder-front {
+  transform: rotateX(-18deg);
+}
+@media (hover: hover) {
+  .folder:hover .sheet {
+    transform: var(--fan);
+  }
+  .folder:hover .folder-front {
+    transform: rotateX(-18deg);
+  }
+}
+@media (max-width: 720px) {
+  .folders {
+    grid-template-columns: min(78vw, 360px);
+  }
+  .folder:last-child {
+    width: 100%;
+  }
+  .folder:first-child .sheet {
+    transform: var(--fan);
+  }
+}
