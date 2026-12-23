@@ -1,0 +1,238 @@
+.cms {
+  min-height: 100svh;
+  background:
+    radial-gradient(ellipse at 85% 0%, #243565, transparent 56%), #080c1b;
+  color: white;
+  padding: 28px 5% 80px;
+}
+.studio {
+  max-width: 980px;
+  margin: auto;
+}
+.cms .bar,
+.cms .groups,
+.cms .entry {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.cms .bar {
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.cms strong {
+  margin-right: auto;
+}
+.cms h1 {
+  font-size: clamp(30px, 5vw, 54px);
+  letter-spacing: -0.055em;
+  font-weight: 800;
+  line-height: 1.2;
+  margin: 50px 0 22px;
+}
+.cms h1 span,
+.cms .notice {
+  color: #a7bcff;
+}
+.cms h2 {
+  font-size: 23px;
+  font-weight: 700;
+  letter-spacing: -0.035em;
+}
+.cms button,
+.cms a,
+.cms .panel {
+  border: 1px solid #ffffff24;
+  background: #ffffff09;
+  border-radius: 24px;
+  padding: 10px 17px;
+}
+.cms button:hover,
+.cms a:hover {
+  background: #ffffff14;
+}
+.cms .primary,
+.cms [aria-pressed="true"] {
+  background: linear-gradient(120deg, #315ed9, #594eca);
+  box-shadow: inset 0 1px #ffffff40;
+}
+.cms :disabled {
+  cursor: default;
+  opacity: 0.65;
+}
+.cms .groups {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  margin: 28px 0 20px;
+}
+.cms .groups button {
+  justify-content: start;
+  padding: 18px;
+  border-radius: 16px;
+}
+.cms b {
+  margin-left: auto;
+}
+.cms .panel {
+  padding: clamp(16px, 3vw, 32px);
+  background: #111930ed;
+}
+.cms .panel > .bar {
+  margin-bottom: 20px;
+}
+.cms .entry {
+  width: 100%;
+  text-align: left;
+  justify-content: start;
+  border: 0;
+  border-top: 1px solid #ffffff17;
+  border-radius: 0;
+  background: transparent;
+  padding: 15px 4px;
+}
+.cms .entry img,
+.cms .entry > svg:first-child {
+  width: 76px;
+  height: 50px;
+  object-fit: cover;
+  background: #243153;
+  border-radius: 9px;
+  flex: none;
+}
+.cms .entry span {
+  margin-right: auto;
+  overflow-wrap: anywhere;
+}
+.cms small,
+.cms label,
+.cms p {
+  display: block;
+  color: #b7c4e2;
+  font-size: 13px;
+  font-weight: 500;
+}
+.cms .live {
+  color: #81e6c2;
+}
+.cms .danger,
+.cms [role="alert"] {
+  color: #ffacac;
+}
+.cms fieldset {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  min-width: 0;
+}
+.cms .wide {
+  grid-column: 1/-1;
+}
+.cms input:not([type="checkbox"]),
+.cms textarea,
+.cms select {
+  display: block;
+  background: #090f22;
+  color: white;
+  padding: 12px;
+  border: 1px solid #46516d;
+  border-radius: 10px;
+  margin: 6px 0;
+  width: 100%;
+}
+.cms input::file-selector-button {
+  cursor: pointer;
+  color: #96bcff;
+  margin-right: 12px;
+}
+.cms .login {
+  max-width: 440px;
+  margin: 10vh auto;
+  display: grid;
+  gap: 18px;
+}
+.cms .login h1 {
+  margin: 0;
+  font-size: 32px;
+}
+@media (max-width: 740px) {
+  .cms .groups {
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+  .cms button,
+  .cms .groups button,
+  .cms a {
+    padding: 10px;
+    font-size: 12px;
+  }
+  .cms .bar,
+  .cms .entry {
+    gap: 8px;
+  }
+  .cms .entry img,
+  .cms .entry > svg:first-child {
+    width: 44px;
+    height: 40px;
+  }
+  .cms .entry > svg:last-child {
+    display: none;
+  }
+  .cms fieldset {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .cms label {
+    min-width: 0;
+  }
+  .cms small {
+    font-size: 11px;
+  }
+}
+.cms .access {
+  display: grid;
+  gap: 18px;
+  max-width: 650px;
+  margin: 8vh auto;
+  overflow-wrap: anywhere;
+}
+.cms .access pre {
+  white-space: pre-wrap;
+  padding: 16px;
+  background: #080c1b;
+  border-radius: 12px;
+  font-size: 13px;
+  user-select: all;
+}
+.cms .cv-current {
+  background: #090f22;
+  border: 1px solid #46516d;
+  border-radius: 14px;
+  padding: 16px;
+  overflow-wrap: anywhere;
+}
+.cms .cv-current small {
+  color: #81e6c2;
+  margin-bottom: 4px;
+}
+.cms .cv-picker {
+  position: relative;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+}
+.cms .cv-picker span {
+  display: inline-block;
+  padding: 9px 14px;
+  margin-right: 10px;
+  color: white;
+  border-radius: 24px;
+  border: 1px solid #46516d;
+}
+.cms .cv-picker:focus-within {
+  outline: 2px solid #96bcff;
+}
+.cms .cv-picker input[type="file"] {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+}

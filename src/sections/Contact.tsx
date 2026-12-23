@@ -1,8 +1,10 @@
-import { useState, type FormEvent } from "react";
+import { HeroContext } from "../cms/hero";
+import { useContext, useState, type FormEvent } from "react";
 import { FiSend, FiDownload, FiArrowUpRight, FiFileText } from "react-icons/fi";
 import Title from "../components/SectionDivider";
-import { profile, socialLinks } from "../data/profile";
+import { socialLinks } from "../data/profile";
 export default function Contact() {
+  const profile = useContext(HeroContext);
   const [status, setStatus] = useState("");
   async function submit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -50,7 +52,7 @@ export default function Contact() {
             <FiFileText />
             <span>
               <strong>Download CV</strong>
-              <small>{profile.name} &middot; PDF</small>
+              <small>{profile.name} {profile.highlight} &middot; PDF</small>
             </span>
             <FiDownload />
           </a>

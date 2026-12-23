@@ -180,6 +180,10 @@ canvas,
 }
 .hero-copy {
   padding: 130px 0 190px;
+  overflow-wrap: anywhere;
+}
+.hero-copy h1 span {
+  max-width: 96%;
 }
 @keyframes enter {
   from {

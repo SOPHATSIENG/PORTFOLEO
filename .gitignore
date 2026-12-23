@@ -23,4 +23,25 @@ dist-ssr
 *.sln
 *.sw?
 
+# Local environment and CLI state
+.env
+.env.*
+!.env.example
+.vercel/
+supabase/.temp/
+supabase/.branches/
+
+# Build caches, tests and generated audits
 .cache/
+.vite/
+*.tsbuildinfo
+coverage/
+playwright-report/
+test-results/
+.kombai/
+.shrink/
+.unslop-anything/visits/
+
+# Windows metadata
+Thumbs.db
+Desktop.ini

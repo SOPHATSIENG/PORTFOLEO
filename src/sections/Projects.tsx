@@ -6,24 +6,27 @@ import { useProjectScroll } from "../motion/useProjectScroll";
 import { FiAward, FiCode, FiChevronLeft, FiChevronRight } from "react-icons/fi";
 import { FaTrophy } from "react-icons/fa";
 import { motion, useReducedMotion } from "framer-motion";
-import { projects } from "../data/projects";
-import { certificates, awards } from "../data/achievements";
+import { useContent } from "../cms/content";
 import ProjectCard from "../components/ProjectCard";
 import ProjectBackground from "../components/ProjectBackground";
 import PortfolioFolder from "../components/PortfolioFolder";
 import PortfolioIntro from "../components/PortfolioIntro";
 import Title from "../components/SectionDivider";
 
-const tabs = [
-  { label: "Projects", icon: FiCode, items: projects },
-  { label: "Certificates", icon: FiAward, items: certificates },
-  { label: "Awards", icon: FaTrophy, items: awards },
-];
 export default function Projects({ children }: { children: ReactNode }) {
+  const { projects, certificates, awards, gallery, status } = useContent();
+  const tabs = [
+    { label: "Projects", icon: FiCode, items: projects },
+    { label: "Certificates", icon: FiAward, items: certificates },
+    { label: "Awards", icon: FaTrophy, items: awards },
+  ];
   const [active, setActive] = useState(0);
   const reduced = useReducedMotion();
   const { label, items } = tabs[active];
-  const { runway, track, overflow } = useProjectScroll(label, reduced);
+  const { runway, track, overflow } = useProjectScroll(
+    label + items.length,
+    reduced,
+  );
   function switchTab(e: KeyboardEvent<HTMLDivElement>) {
     const next: Record<string, number> = {
       ArrowRight: (active + 1) % tabs.length,
@@ -139,7 +142,7 @@ export default function Projects({ children }: { children: ReactNode }) {
                         <a
                           className="portfolio-card"
                           href={item.url}
-                          key={item.url}
+                          key={item.id}
                         >
                           <img src={item.image} alt="" />
                           {item.title}
@@ -155,7 +158,8 @@ export default function Projects({ children }: { children: ReactNode }) {
                           "slide-control " + (step < 0 ? "prev" : "next")
                         }
                         aria-label={
-                          (step < 0 ? "Previous " : "Next ") + label.toLowerCase()
+                          (step < 0 ? "Previous " : "Next ") +
+                          label.toLowerCase()
                         }
                         onClick={() => move(step)}
                       >
@@ -165,13 +169,13 @@ export default function Projects({ children }: { children: ReactNode }) {
                 </div>
               ) : (
                 <p className="portfolio-empty">
-                  No {label.toLowerCase()} published yet.
+                  {status || `No ${label.toLowerCase()} published yet.`}
                 </p>
               )}
             </div>
           </div>
         </section>
-        <PhotoCollage />
+        {gallery.length > 0 && <PhotoCollage gallery={gallery} />}
         <Contact />
         <Footer />
       </div>

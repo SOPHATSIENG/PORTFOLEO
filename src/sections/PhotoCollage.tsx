@@ -56,7 +56,7 @@ function Snapshot({
   );
 }
 
-export default function PhotoCollage() {
+export default function PhotoCollage({ gallery }: { gallery: Photo[] }) {
   const ref = useRef<HTMLDivElement>(null);
   const { scrollYProgress } = useScroll({
     target: ref,
@@ -75,8 +75,8 @@ export default function PhotoCollage() {
           className="photo-board"
           style={reduced ? undefined : { scale, opacity }}
         >
-          {photos.map((photo) => (
-            <Snapshot key={photo.src} photo={photo} travel={travel} />
+          {gallery.map((photo) => (
+            <Snapshot key={photo.order} photo={photo} travel={travel} />
           ))}
         </motion.div>
       </div>

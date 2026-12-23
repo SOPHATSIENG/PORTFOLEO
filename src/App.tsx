@@ -1,4 +1,5 @@
 ﻿import Navigation from "./components/Navigation";
+import { HeroContext, useHeroText } from "./cms/hero";
 import Hero from "./sections/Hero";
 import About from "./sections/About";
 import Education from "./sections/Education";
@@ -9,6 +10,7 @@ import { useEffect } from "react";
 import Lenis from "lenis";
 import "lenis/dist/lenis.css";
 export default function App() {
+  const { text } = useHeroText();
   useEffect(() => {
     const scroll = new Lenis({
       autoRaf: true,
@@ -26,7 +28,8 @@ export default function App() {
       },
       prevent: (node) =>
         node instanceof HTMLDialogElement ||
-        (node instanceof HTMLTextAreaElement && node.scrollHeight > node.clientHeight),
+        (node instanceof HTMLTextAreaElement &&
+          node.scrollHeight > node.clientHeight),
     });
     // Cancel pending wheel inertia before the browser follows a section link.
     function onNavigate(event: MouseEvent) {
@@ -57,14 +60,16 @@ export default function App() {
   return (
     <MotionConfig reducedMotion="user">
       <Navigation />
-      <main>
-        <Hero />
-        <About />
-        <Projects>
-          <Education />
-          <Skills />
-        </Projects>
-      </main>
+      <HeroContext.Provider value={text}>
+        <main>
+          <Hero />
+          <About />
+          <Projects>
+            <Education />
+            <Skills />
+          </Projects>
+        </main>
+      </HeroContext.Provider>
     </MotionConfig>
   );
 }
